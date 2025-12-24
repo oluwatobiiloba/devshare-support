@@ -9,7 +9,7 @@ DevShare is a macOS menu bar application that creates a secure local network mes
 ## Getting Help
 
 ### Reporting Issues
-Please use the [Issues](https://github.com/[your-username]/devshare-support/issues) tab to:
+Please use the [Issues](https://github.com/oluwatobiiloba/devshare-support/issues) tab to:
 - Report bugs
 - Request new features
 - Ask questions
